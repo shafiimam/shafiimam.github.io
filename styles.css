@@ -324,6 +324,24 @@ article.case:nth-of-type(3) { top: 126px; }
 .more__all { max-width: var(--maxw); margin: clamp(2rem, 4vw, 3.5rem) auto 0; text-align: center; }
 
 /* =========================================================
+   CASE FOOT — verified fact line, no invented metrics
+   ========================================================= */
+.case__foot { flex-direction: column; align-items: flex-start; gap: 1.1rem; }
+.case__foot .metric__cap { max-width: 64ch; }
+.deets dd { margin-inline-start: 0; }  /* UA default indents <dd> by 40px */
+
+/* =========================================================
+   EXPERIENCE
+   ========================================================= */
+.xp__list { max-width: var(--maxw); margin: 0 auto; }
+.xp__list .arow { align-items: baseline; }
+.xp__co { color: var(--ink-soft); font-weight: 500; }
+.xp__note { flex-basis: 100%; margin-top: 0.55rem; color: var(--ink-soft); font-size: 0.97rem; max-width: 72ch; }
+.xp__creds { margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: clamp(2rem, 4vw, 3rem); border-top: 1px solid var(--line); }
+.xp__cred li { color: var(--ink-soft); font-size: 0.93rem; line-height: 1.45; padding: 0.5rem 0; }
+.xp__cred b { display: block; font-family: var(--sans); font-weight: 600; font-size: 1rem; color: var(--ink); margin-bottom: 0.15rem; }
+
+/* =========================================================
    MOTION
    ========================================================= */
 [data-stagger] { opacity: 0; transform: translateY(24px); }
