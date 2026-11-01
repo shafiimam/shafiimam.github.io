@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<rect width="800" height="600" fill="#eeede7"/>
+<g font-family="Arial, sans-serif" fill="#111110">
+<text x="56" y="68" font-size="15" letter-spacing="3">CONCEPT OVERVIEW · DESIGN PROTOTYPE</text>
+<text x="56" y="128" font-size="44" font-weight="600">AI Stylist</text>
+<text x="56" y="164" font-size="21" fill="#66665f">Design prepared with Claude Design</text>
+<rect x="56" y="205" width="688" height="88" rx="12" fill="#fbfbf8" stroke="#c9c8c0"/>
+<text x="78" y="237" font-size="22" font-weight="600">Planned: discover and select</text>
+<text x="78" y="266" font-size="19" fill="#55554f">Browse a fashion catalog and choose an item</text>
+<path d="M400 293v20" stroke="#99998f"/>
+<rect x="56" y="313" width="688" height="88" rx="12" fill="#fbfbf8" stroke="#c9c8c0"/>
+<text x="78" y="345" font-size="22" font-weight="600">Planned: photo-based try-on</text>
+<text x="78" y="374" font-size="19" fill="#55554f">Explore the intended upload and preview journey</text>
+<path d="M400 401v20" stroke="#99998f"/>
+<rect x="56" y="421" width="688" height="88" rx="12" fill="#fbfbf8" stroke="#c9c8c0"/>
+<text x="78" y="453" font-size="22" font-weight="600">Planned: continue to cart</text>
+<text x="78" y="482" font-size="19" fill="#55554f">Review a selection before continuing shopping</text>
+<text x="56" y="554" font-size="17" fill="#66665f">Available today: design prototype only · No working app demo</text>
+</g></svg>

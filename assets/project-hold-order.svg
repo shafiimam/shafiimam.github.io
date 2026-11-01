@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<rect width="800" height="600" fill="#eeede7"/>
+<g font-family="Arial, sans-serif" fill="#111110">
+<text x="56" y="68" font-size="15" letter-spacing="3">WORKFLOW OVERVIEW</text>
+<text x="56" y="128" font-size="46" font-weight="600">Hold Order</text>
+<text x="56" y="164" font-size="21" fill="#66665f">Full stack client application</text>
+<rect x="56" y="205" width="688" height="88" rx="12" fill="#fbfbf8" stroke="#c9c8c0"/>
+<text x="78" y="237" font-size="22" font-weight="600">Customer</text>
+<text x="78" y="266" font-size="19" fill="#55554f">Checkout and account extensions</text>
+<path d="M400 293v20" stroke="#99998f" fill="none"/>
+<rect x="56" y="313" width="688" height="88" rx="12" fill="#fbfbf8" stroke="#c9c8c0"/>
+<text x="78" y="345" font-size="22" font-weight="600">Application</text>
+<text x="78" y="374" font-size="19" fill="#55554f">Merchant dashboard and business rules</text>
+<path d="M400 401v20" stroke="#99998f" fill="none"/>
+<rect x="56" y="421" width="688" height="88" rx="12" fill="#fbfbf8" stroke="#c9c8c0"/>
+<text x="78" y="453" font-size="22" font-weight="600">Data and jobs</text>
+<text x="78" y="482" font-size="19" fill="#55554f">PostgreSQL, webhooks, and reminders</text>
+</g></svg>
